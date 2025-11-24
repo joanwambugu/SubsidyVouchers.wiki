@@ -36,4 +36,19 @@ This DApp solves the challenge of **fraud and inefficiency in agricultural subsi
 
 ## 🧱 System Architecture
 
-
++-----------------------+
+| Funder Wallet |
+| (MetaMask / Web3) |
++----------+------------+
+|
+v
++-----------------------+
+| SubsidyVouchers.sol |
+| Smart Contract |
++----------+------------+
+|
+v
++-----------------------+
+| Supplier Wallets |
+| (MetaMask Accounts) |
++-----------------------+
